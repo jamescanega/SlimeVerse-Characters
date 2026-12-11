@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse characters from That Time I Got Reincarnated as a Slime.">
+  <title>SlimeVerse | Character Browser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SlimeVerse home"><span class="brand-mark">S</span> SLIME<span>VERSE</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#characters">Characters</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="top-link" href="#characters">Explore <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero cinematic-hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE WORLD OF JURA TEMPEST</p>
+        <p class="hero-kicker">THAT TIME I GOT REINCARNATED AS A SLIME</p>
+        <h1>A nation<br>reborn by a <em>slime.</em></h1>
+        <p class="hero-description">Step into the world of Rimuru Tempest. Explore the allies, monsters, Demon Lords, and legendary beings who shape the Jura Tempest Federation.</p>
+        <a class="primary-button" href="#characters">Explore the characters <span>↓</span></a>
+        <div class="hero-signature"><span class="signature-line"></span><span>RIMURU TEMPEST</span><span class="signature-dot">✦</span> FOUNDER OF THE JURA TEMPEST FEDERATION</div>
+      </div>
+      <div class="hero-image-caption"><span>JURA TEMPEST</span><i></i><span>A WORLD UNITED</span></div>
+    </section>
+
+    <section class="catalog" id="characters">
+      <div class="section-heading">
+        <div><p class="eyebrow">ALLIES · RIVALS · LEGENDS</p><h2>Meet the <em>residents.</em></h2></div>
+        <p class="result-count" id="resultCount">Showing all characters</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search a character..." autocomplete="off"></label>
+        <label class="filter-wrap"><span class="sr-only">Filter by group</span>
+          <select id="groupFilter">
+            <option value="all">All groups</option>
+            <option value="Tempest">Jura Tempest</option>
+            <option value="Demon">Demon / Primordial</option>
+            <option value="Other">Other characters</option>
+          </select>
+        </label>
+      </div>
+      <div class="character-grid" id="characterGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No characters found. Try another name or group.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-icon">J.T.</div>
+      <div><p class="eyebrow">ABOUT THIS FAN PROJECT</p><h2>The world of <em>Tempest.</em></h2>
+      <p>SlimeVerse is a simple fan-made character browser. Search the directory, filter characters by group, and select a profile to read a short introduction.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span> SLIME<span>VERSE</span></a><p>Fan-made character guide · Not an official website</p><a href="#characters">Back to top ↑</a></footer>
+
+  <dialog id="characterDialog" class="profile-dialog">
+    <button class="close-dialog" id="closeDialog" aria-label="Close profile">×</button>
+    <div class="dialog-avatar" id="dialogAvatar"></div>
+    <p class="eyebrow" id="dialogGroup"></p>
+    <h2 id="dialogName"></h2>
+    <p id="dialogDescription"></p>
+  </dialog>
+</body>
+</html>

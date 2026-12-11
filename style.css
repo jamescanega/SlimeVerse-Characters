@@ -1,0 +1,114 @@
+:root{--ink:#17231f;--muted:#6c7973;--green:#a7e66d;--deep:#193b31;--cream:#f7f8f2;--line:#e4e9df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}.topbar{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fbfcf8}.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font:800 15px Outfit,sans-serif;letter-spacing:1.2px}.brand>span:last-child{color:#6d9d49;margin-left:-8px}.brand-mark{display:grid;place-items:center;width:29px;height:29px;border-radius:10px;background:var(--green);font-size:17px;color:var(--deep)}nav{display:flex;gap:34px}nav a,.top-link,footer>a:last-child{font-size:13px;text-decoration:none;color:var(--muted);font-weight:600}nav a.active,nav a:hover{color:var(--ink)}.top-link{color:var(--ink)}.top-link span{color:#79a84d;margin-left:8px}.hero{min-height:470px;padding:68px 11% 62px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;background:radial-gradient(ellipse at 78% 48%,#e7f5d8 0,transparent 36%),linear-gradient(115deg,#fbfcf8,#f2f7eb)}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;color:#71964f;margin:0 0 15px}.eyebrow span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8bc65b;margin-right:8px}h1,h2{font-family:Outfit,sans-serif;letter-spacing:-1.8px;margin:0}h1{font-size:clamp(48px,6vw,76px);line-height:.98}h1 em,h2 em{font-style:normal;color:#79a94e}.hero-description{max-width:440px;color:var(--muted);line-height:1.75;font-size:14px;margin:22px 0 27px}.hero-description strong{color:#33423b}.primary-button{display:inline-flex;align-items:center;gap:26px;background:var(--deep);color:white;text-decoration:none;padding:14px 18px;border-radius:7px;font-size:12px;font-weight:700;box-shadow:0 8px 20px #193b3120}.primary-button span{color:var(--green);font-size:17px}.hero-art{height:300px;position:relative;display:grid;place-items:center}.slime{width:205px;height:180px;position:relative;border-radius:48% 52% 43% 45%/58% 58% 42% 42%;background:linear-gradient(145deg,#c7ff86 5%,#8edc4f 58%,#5eae37);box-shadow:inset -15px -17px 28px #4f9d3040,inset 13px 12px 25px #f3ffcf,0 28px 45px #79b94b40;transform:rotate(-4deg);z-index:2}.slime:before{content:"";position:absolute;width:56px;height:35px;background:#a8ed6c;top:-14px;left:75px;border-radius:100% 0 100% 0;transform:rotate(18deg)}.slime-shine{position:absolute;top:30px;left:35px;width:35px;height:14px;border-radius:50%;background:#efffd7aa;transform:rotate(-35deg)}.eyes{position:absolute;top:83px;left:66px;display:flex;gap:37px}.eyes i{width:10px;height:16px;background:#244a36;border-radius:50%}.slime-mouth{position:absolute;top:111px;left:98px;width:12px;height:7px;border-bottom:2px solid #315c3e;border-radius:50%}.orbit{position:absolute;border:1px solid #b7d99d;border-radius:50%;transform:rotate(-22deg)}.orbit-one{width:320px;height:125px}.orbit-two{width:260px;height:210px;transform:rotate(48deg);border-style:dashed}.floating-tag{position:absolute;background:#fff;border:1px solid var(--line);border-radius:5px;padding:9px 12px;font-size:9px;font-weight:800;letter-spacing:1.1px;box-shadow:0 8px 25px #213b1b12}.tag-one{top:48px;right:5px}.tag-two{bottom:39px;left:8px}.spark{position:absolute;color:#87b95b;font-size:27px}.spark-one{top:25px;left:18%}.spark-two{bottom:30px;right:17%;font-size:35px}.catalog{padding:75px 11% 85px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:27px}.section-heading h2,.about h2{font-size:clamp(30px,4vw,43px)}.result-count{font-size:11px;color:var(--muted);margin:0 0 5px}.toolbar{display:flex;gap:12px;margin-bottom:25px}.search-box,.filter-wrap{height:47px;border:1px solid var(--line);background:#fff;border-radius:7px;display:flex;align-items:center}.search-box{flex:1;padding:0 14px;gap:10px}.search-box span{font-size:25px;color:#7ca253}.search-box input{border:0;outline:0;width:100%;font:13px "DM Sans";color:var(--ink)}.filter-wrap select{height:100%;min-width:165px;padding:0 14px;border:0;outline:0;background:transparent;color:#46534c;font:12px "DM Sans";cursor:pointer}.character-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.character-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;text-align:left;cursor:pointer;transition:.2s;min-width:0}.character-card:hover{transform:translateY(-4px);border-color:#b6d89b;box-shadow:0 12px 25px #1b352010}.avatar{height:130px;border-radius:8px;display:grid;place-items:center;margin-bottom:15px;font:700 37px Outfit,sans-serif;color:#315039;background:linear-gradient(145deg,#e9f7dc,#cde9b5)}.avatar.purple{background:linear-gradient(145deg,#eee7f8,#d8c9ed);color:#665083}.avatar.blue{background:linear-gradient(145deg,#e4f2f7,#c5e4ed);color:#386778}.avatar.gold{background:linear-gradient(145deg,#fbf1d9,#f0dca7);color:#82662d}.card-meta{font-size:9px;letter-spacing:1.3px;color:#7d9e62;font-weight:800;text-transform:uppercase}.character-card h3{font:700 17px Outfit,sans-serif;margin:6px 0 5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.character-card p{font-size:11px;color:var(--muted);line-height:1.5;margin:0}.empty-state{text-align:center;color:var(--muted);padding:35px}.about{margin:0 11% 75px;padding:35px 38px;border-radius:12px;background:#eaf3e2;display:flex;gap:25px;align-items:flex-start}.about-icon{width:43px;height:43px;flex:0 0 43px;border-radius:12px;background:#d2e9bf;display:grid;place-items:center;color:#608e3f;font-size:22px}.about .eyebrow{margin-bottom:9px}.about h2{font-size:30px}.about p:last-child{max-width:650px;color:#66746b;font-size:13px;line-height:1.7;margin-bottom:0}footer{border-top:1px solid var(--line);padding:25px 7%;display:flex;align-items:center;justify-content:space-between}footer p{font-size:10px;color:var(--muted)}.profile-dialog{width:min(420px,calc(100% - 30px));border:1px solid var(--line);border-radius:14px;padding:30px;background:#fbfcf8;color:var(--ink);box-shadow:0 25px 90px #10201645}.profile-dialog::backdrop{background:#10201688;backdrop-filter:blur(3px)}.close-dialog{position:absolute;right:15px;top:10px;border:0;background:transparent;font-size:27px;color:#718078;cursor:pointer}.dialog-avatar{width:82px;height:82px;border-radius:20px;display:grid;place-items:center;background:#e0f1d1;color:#416a32;font:700 28px Outfit;margin-bottom:20px}.profile-dialog h2{font-size:30px;margin-bottom:12px}.profile-dialog>p:last-child{font-size:13px;line-height:1.7;color:var(--muted)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.hero{padding-left:7%;padding-right:7%}.catalog{padding-left:7%;padding-right:7%}.character-grid{grid-template-columns:repeat(3,1fr)}.about{margin-left:7%;margin-right:7%}}
+@media(max-width:600px){.topbar{padding:0 5%;height:66px}nav{gap:15px}nav a{font-size:11px}.top-link{display:none}.hero{grid-template-columns:1fr;padding:55px 7% 30px}.hero-art{height:240px;grid-row:1}.hero-copy{grid-row:2}.slime{transform:scale(.8)}.orbit-one{width:260px}.orbit-two{width:220px}.catalog{padding:55px 6%}.section-heading{display:block}.result-count{margin-top:9px}.toolbar{flex-direction:column}.filter-wrap select{width:100%}.character-grid{grid-template-columns:repeat(2,1fr);gap:10px}.character-card{padding:11px}.avatar{height:105px}.character-card h3{font-size:14px}.about{margin:0 6% 50px;padding:25px 20px;gap:15px}.about h2{font-size:25px}footer{padding:22px 6%;flex-wrap:wrap;gap:12px}footer p{order:3;width:100%;margin:0}}
+
+
+/* Character portraits with individual, animated elemental auras */
+.character-card{overflow:visible}
+.portrait-wrap{height:155px;position:relative;isolation:isolate;display:grid;place-items:center;margin:0 0 15px;border-radius:9px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--aura) 17%,transparent),#101923 76%);overflow:hidden}
+.portrait-wrap::before{content:"";position:absolute;inset:9px 16px;border-radius:48%;background:conic-gradient(from 0deg,transparent 0 18%,var(--aura),#fff 25%,transparent 37% 55%,var(--aura),transparent 75% 100%);filter:blur(17px);opacity:.8;animation:aura-spin 7s linear infinite;z-index:-1}
+.portrait-wrap::after{content:"";position:absolute;inset:5px;border:1px solid color-mix(in srgb,var(--aura) 65%,transparent);border-radius:8px;box-shadow:0 0 13px var(--aura),inset 0 0 18px color-mix(in srgb,var(--aura) 30%,transparent);pointer-events:none}
+.character-image{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:center bottom;opacity:0;filter:drop-shadow(0 0 7px var(--aura)) drop-shadow(0 0 17px color-mix(in srgb,var(--aura) 75%,transparent));transition:opacity .35s ease,filter .3s ease}
+.character-image.is-visible{opacity:1}
+.portrait-fallback{position:absolute;inset:0;height:auto;margin:0;border-radius:8px;background:transparent;color:var(--aura);font-size:43px;text-shadow:0 0 14px var(--aura),0 0 28px var(--aura)}
+.aura-spark{position:absolute;z-index:2;color:#fff;text-shadow:0 0 8px var(--aura),0 0 15px var(--aura);animation:spark-float 2.8s ease-in-out infinite}
+.spark-a{top:13px;left:15px;font-size:17px}.spark-b{right:14px;bottom:15px;font-size:23px;animation-delay:1s}
+.character-card:hover .portrait-wrap::before{opacity:1;filter:blur(21px)}
+.character-card:hover .character-image{filter:drop-shadow(0 0 10px var(--aura)) drop-shadow(0 0 25px var(--aura))}
+.dialog-avatar{box-shadow:0 0 18px var(--aura),0 0 35px color-mix(in srgb,var(--aura) 55%,transparent)}
+@keyframes aura-spin{to{transform:rotate(360deg) scale(1.06)}}
+@keyframes spark-float{0%,100%{transform:translateY(0) scale(.9);opacity:.65}50%{transform:translateY(-8px) scale(1.2);opacity:1}}
+@media(max-width:600px){.portrait-wrap{height:125px}}
+@media(prefers-reduced-motion:reduce){.portrait-wrap::before,.aura-spark{animation:none}}
+
+/* Cinematic character gallery: full-bleed portraits, dramatic shadows and aura lighting */
+.character-grid{gap:20px}
+.character-card{position:relative;padding:0 0 18px;background:linear-gradient(180deg,#101a1d 0%,#14211f 100%);border:1px solid #30443c;border-radius:13px;overflow:hidden;color:#f5f8f1;box-shadow:0 12px 30px #08120f18}
+.character-card:hover{transform:translateY(-7px) scale(1.012);border-color:var(--aura);box-shadow:0 18px 38px #08120f35,0 0 24px color-mix(in srgb,var(--aura) 35%,transparent)}
+.portrait-wrap{height:260px;margin:0 0 16px;border-radius:0;overflow:hidden;background:#10191b;box-shadow:inset 0 -70px 70px #07100dcc}
+.portrait-wrap::before{inset:-15px;background:conic-gradient(from 0deg,transparent 0 18%,var(--aura),#fff 25%,transparent 37% 55%,var(--aura),transparent 75% 100%);filter:blur(24px);opacity:.7;z-index:2;mix-blend-mode:screen}
+.portrait-wrap::after{inset:8px;border:1px solid color-mix(in srgb,var(--aura) 65%,transparent);border-radius:8px;box-shadow:0 0 20px var(--aura),inset 0 0 28px color-mix(in srgb,var(--aura) 25%,transparent);z-index:3}
+.character-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;opacity:1;filter:saturate(1.12) contrast(1.08) brightness(.88);transform:scale(1.035);transition:transform .6s ease,filter .6s ease}
+.character-card:hover .character-image{transform:scale(1.12);filter:saturate(1.22) contrast(1.12) brightness(1.02) drop-shadow(0 0 13px var(--aura))}
+.portrait-shade{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,#07100f05 35%,#07100f70 76%,#07100ff0 100%),linear-gradient(115deg,color-mix(in srgb,var(--aura) 17%,transparent),transparent 55%);pointer-events:none}
+.card-meta{display:inline-block;margin:0 17px;color:var(--aura);font-size:9px;letter-spacing:1.6px}
+.character-card h3{margin:7px 17px 5px;color:#f7fbf4;font-size:19px;letter-spacing:.1px}
+.character-card p{margin:0 17px;color:#b6c5bc;font-size:11px}
+.aura-spark{z-index:4}
+.dialog-avatar{width:100%;height:250px;border-radius:10px;overflow:hidden;background:#10191b;margin:0 0 20px;box-shadow:0 0 22px var(--aura),0 0 48px color-mix(in srgb,var(--aura) 45%,transparent)}
+.dialog-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(1.15) contrast(1.08)}
+.profile-dialog{background:linear-gradient(160deg,#172420,#0d1715);border-color:#40594d;color:#f4f8f2}
+.profile-dialog .eyebrow{color:#b5df91}
+.profile-dialog>p:last-child{color:#c0cdc5}
+.profile-dialog h2{color:#fff}
+@media(max-width:600px){.portrait-wrap{height:185px}.character-grid{gap:11px}.character-card{padding-bottom:14px}.character-card h3{font-size:15px;margin-left:12px;margin-right:12px}.card-meta{margin-left:12px;margin-right:12px}.character-card p{margin-left:12px;margin-right:12px;font-size:10px}.dialog-avatar{height:220px}}
+
+
+/* Rimuru / Jura Tempest visual identity */
+:root{
+  --ink:#eaf7ff;--muted:#a7bfce;--green:#72dfff;--deep:#071b2c;
+  --cream:#071521;--line:#1b3b50;
+}
+body{background:#071521;color:#eaf7ff}
+.topbar{background:#071521eF;border-bottom:1px solid #24465b}
+.brand{color:#f0f9ff}
+.brand>span:last-child{color:#72dfff}
+.brand-mark{background:linear-gradient(145deg,#b7f3ff,#3db8ed);color:#08263a;border-radius:50%}
+nav a,.top-link,footer>a:last-child{color:#a9c2d2}
+nav a.active,nav a:hover,.top-link{color:#f1fbff}
+.top-link span{color:#72dfff}
+.cinematic-hero{
+  position:relative;isolation:isolate;min-height:610px;padding:82px 11% 76px;
+  display:flex;align-items:center;overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(3,15,27,.96) 0%,rgba(4,19,32,.88) 34%,rgba(4,20,34,.34) 63%,rgba(4,20,34,.04) 100%),
+    linear-gradient(0deg,rgba(3,14,25,.48),transparent 36%),
+    url("images/rimuru-tempest-hero.png");
+  background-size:cover;background-position:center 42%;
+}
+.cinematic-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 78% 45%,#41caff26,transparent 38%)}
+.hero-copy{position:relative;z-index:2;max-width:590px}
+.hero-copy .eyebrow{color:#8de6ff;letter-spacing:2.6px}
+.hero-copy .eyebrow span{background:#72dfff;box-shadow:0 0 14px #72dfff}
+.hero-kicker{font-size:10px;letter-spacing:3px;font-weight:800;color:#b5d9eb;margin:0 0 16px}
+h1{font-size:clamp(48px,6.3vw,82px);line-height:.98;color:#f3faff;text-shadow:0 5px 30px #00101d80}
+h1 em,h2 em{color:#72dfff}
+.hero-description{max-width:460px;color:#c1d5e1;font-size:15px;line-height:1.8}
+.hero-description strong{color:#fff}
+.primary-button{background:linear-gradient(110deg,#137eb2,#155a85);border:1px solid #68d9ff70;color:#fff;box-shadow:0 9px 35px #007ab34a}
+.primary-button span{color:#a8efff}
+.hero-signature{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:35px;color:#a9c6d8;font-size:8px;font-weight:800;letter-spacing:1.4px}
+.hero-signature>span:nth-child(2){color:#e9f9ff}
+.signature-line{width:32px;height:1px;background:#6ddfff}
+.signature-dot{color:#76e2ff;font-size:15px}
+.hero-image-caption{position:absolute;right:7%;bottom:34px;display:flex;align-items:center;gap:10px;color:#d5effb;font-size:9px;letter-spacing:2px;font-weight:800;text-shadow:0 2px 12px #00101d}
+.hero-image-caption i{width:28px;height:1px;background:#83e7ff}
+.catalog{background:linear-gradient(180deg,#081724,#0a1c2a);color:#effaff}
+.section-heading h2,.about h2{color:#f1faff}
+.section-heading .eyebrow,.about .eyebrow{color:#77d8f5}
+.result-count{color:#9eb9ca}
+.search-box,.filter-wrap{background:#0e2535;border-color:#29495c}
+.search-box input,.filter-wrap select{background:transparent;color:#eaf7ff}
+.search-box input::placeholder{color:#86a5b8}
+.filter-wrap select option{background:#0e2535;color:#eaf7ff}
+.character-card{background:linear-gradient(180deg,#102a3b 0%,#091b29 100%);border-color:#24475d}
+.character-card:hover{border-color:var(--aura);box-shadow:0 18px 38px #0008,0 0 24px color-mix(in srgb,var(--aura) 35%,transparent)}
+.character-card p{color:#aac1cf}
+.empty-state{color:#a9c3d2}
+.about{background:linear-gradient(120deg,#102c40,#0c2030);border:1px solid #28516a;color:#c1d5e1}
+.about-icon{background:linear-gradient(145deg,#a7edff,#2ca7dc);color:#062338;box-shadow:0 0 28px #4acbff55}
+.about p:last-child{color:#afc6d4}
+footer{background:#05111c;border-top:1px solid #1b3b50;color:#93adbd}
+footer .brand{color:#eaf7ff}
+.profile-dialog{background:linear-gradient(160deg,#102b3c,#071521);border-color:#39718e}
+@media(max-width:760px){
+ .cinematic-hero{min-height:590px;padding:65px 7% 70px;background-position:61% center;
+  background-image:linear-gradient(90deg,rgba(3,15,27,.92),rgba(4,19,32,.72) 58%,rgba(4,20,34,.28)),linear-gradient(0deg,rgba(3,14,25,.5),transparent 45%),url("images/rimuru-tempest-hero.png")}
+ .hero-copy{max-width:520px}
+ .hero-image-caption{right:7%;bottom:20px;font-size:8px}
+}
+@media(max-width:480px){
+ .cinematic-hero{min-height:560px;background-position:64% center}
+ .hero-kicker{font-size:8px;letter-spacing:2px}
+ .hero-signature{font-size:7px;letter-spacing:1px}
+}
